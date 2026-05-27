@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <link href="/styles/styles.css" rel="stylesheet">
+    <title>Site name | Contacts</title>
+</head>
+<body class="contact__page">
+    <header class="block-wrap header__section">
+        <div class="block-in header__block">
+            <div class="header__content">
+                <div class="header__logo"><a href="/">Site name</a></div>
+                <nav class="header__nav">
+                    <a href="#">Page</a>
+                    <a href="#">Page</a>
+                    <a href="#">Page</a>
+                    <a href="#" class="btn scrollTo" data-id="contact_form">Send Form</a>
+                </nav>
+                <button class="open-menu"><img src="/images/icons/burger-icon.svg" /></button>
+                <button class="close-menu"><img src="/images/icons/close-icon.svg" /></button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="block-wrap contact__section">
+            <div class="block-in contact__block">
+                <div class="contact__content">
+                    <div class="contact__left">
+                        <div class="contact__form">
+                            <form action="/" method="POST" id="contact_form">
+                                <div class="contact__form-title">Contact us</div>
+                                <div class="contact__form-descr">Subheading for description or instructions</div>
+                                <div class="fields-column">
+                                    <div class="field-form field-form-block">
+                                        <label for="form_first">First name<span class="req">*</span></label>
+                                        <input type="text" autocomplete="off" id="form_first" name="form_first" placeholder="Jane" value="">
+                                        <div class="field-form-mess"></div>
+                                    </div>
+                                    <div class="field-form field-form-block">
+                                        <label for="form_last">Last name<span class="req">*</span></label>
+                                        <input type="text" autocomplete="off" id="form_last" name="form_last" placeholder="Smitherton" value="">
+                                        <div class="field-form-mess"></div>
+                                    </div>
+                                </div>
+                                <div class="field-form field-form-block">
+                                    <label for="form_email">Email address<span class="req">*</span></label>
+                                    <input type="email" autocomplete="off" id="form_email" name="form_email" placeholder="email@janesfakedomain.net" value="">
+                                    <div class="field-form-mess"></div>
+                                </div>
+                                <div class="field-form field-form-block">
+                                    <label for="form_phone">Number<span class="req">*</span></label>
+                                    <input type="text" autocomplete="off" id="form_phone" class="input-phone" name="form_phone" placeholder="+380-ХХ-ХХ-ХХ-ХХХ" value="">
+                                    <div class="field-form-mess"></div>
+                                </div>
+                                <div class="field-form field-form-block">
+                                    <label for="form_mess">Your message</label>
+                                    <textarea id="form_mess" name="form_mess" placeholder="Enter your question or message" ></textarea>
+                                    <div class="field-form-mess"></div>
+                                </div>
+                                <div class="form__element-buttons field-form-block">
+                                    <button class="btn send_form">Submit</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="contact__right">
+                        <div class="contact__banner-image image-position">
+                            <img src="/images/contact_banner.webp" alt="banner_contact" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="block-wrap footer__section">
+        <div class="block-in footer__block">
+            <div class="footer__content">
+                <div class="footer__left">
+                    <div class="footer__logo"><a href="/">Site name</a></div>
+                    <div class="footer__socials">
+                        <a href="#"><img src="/images/icons/facebook-icon.svg" alt="facebook" /></a>
+                        <a href="#"><img src="/images/icons/in-icon.svg" alt="in" /></a>
+                        <a href="#"><img src="/images/icons/youtube-icon.svg" alt="youtube" /></a>
+                        <a href="#"><img src="/images/icons/instagram-icon.svg" alt="instagram" /></a>
+                    </div>
+                </div>
+                <div class="footer__right">
+                    <div class="footer__menu">
+                        <div class="footer__menu-title">Topic</div>
+                        <div class="footer__menu-menu">
+                            <ul>
+                                <li><a href="#">Page</a></li>
+                                <li><a href="#">Page</a></li>
+                                <li><a href="#">Page</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer__menu">
+                        <div class="footer__menu-title">Topic</div>
+                        <div class="footer__menu-menu">
+                            <ul>
+                                <li><a href="#">Page</a></li>
+                                <li><a href="#">Page</a></li>
+                                <li><a href="#">Page</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer__menu">
+                        <div class="footer__menu-title">Topic</div>
+                        <div class="footer__menu-menu">
+                            <ul>
+                                <li><a href="#">Page</a></li>
+                                <li><a href="#">Page</a></li>
+                                <li><a href="#">Page</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.inputmask/5.0.9/jquery.inputmask.min.js"></script>
+    <script src="/js/main.js"></script>
+    <script src="/js/form.js"></script>
+</body>
+</html>
